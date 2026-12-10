@@ -2,6 +2,17 @@
 
 [![certify.yml](https://github.com/BenFrohman/torus-velocity-tether/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/torus-velocity-tether/actions/workflows/certify.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47162111228-df8ae97e/](certificates/kernel-certificate-run47162111228-df8ae97e/) holds the unmodified CI artifact from [run 47162111228](https://github.com/BenFrohman/torus-velocity-tether/actions/runs/47162111228) on commit `df8ae97e` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (8271 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 69 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 2 of 2 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937836399) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `94b766a`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **69 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 2 of 2 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/torus-velocity-tether/actions/runs/43937836399)).
@@ -45,3 +56,7 @@ Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this reposito
 ## License and attribution
 
 This work is licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). Any use, reproduction, or redistribution, in whole or in part, must retain the NOTICE file and credit Benjamin Stanley Frohman as the author. If you use this work in a publication, please cite it (see [CITATION.cff](CITATION.cff) / the Zenodo DOI).
+
+## Zenodo records that cite this repository
+
+- Verification Certificate for the Lean 4 Development: torus-velocity-tether: concept DOI (all versions) [10.5281/zenodo.23905376](https://doi.org/10.5281/zenodo.23905376); current version v1.0.1.1 (2026-11-02) [10.5281/zenodo.23905416](https://doi.org/10.5281/zenodo.23905416).
