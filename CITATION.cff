@@ -9,3 +9,10 @@ authors:
     email: "frohmanbenjamin@gmail.com"
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/torus-velocity-tether"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23905376
+    description: 'Zenodo concept DOI (all versions): Verification Certificate for the Lean 4 Development: torus-velocity-tether'
+  - type: doi
+    value: 10.5281/zenodo.23905416
+    description: 'Zenodo current version v1.0.1.1 (2026-11-02): Verification Certificate for the Lean 4 Development: torus-velocity-tether'
